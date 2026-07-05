@@ -29,8 +29,7 @@ printf "%b[ OK ]%b Repository ready\n" "$C_GREEN" "$C_RESET"
 
 printf "%b==>%b Installing application files...\n" "$C_MAGENTA" "$C_RESET"
 rm -rf /usr/local/lib/hivesec
-mkdir -p /usr/local/lib/hivesec
-cp -r /usr/local/src/hivesec /usr/local/lib/hivesec
+cp -r /usr/local/src/hivesec /usr/local/lib/
 printf "%b[ OK ]%b Files copied\n" "$C_GREEN" "$C_RESET"
 
 printf "%b==>%b Creating Python virtual environment...\n" "$C_MAGENTA" "$C_RESET"
